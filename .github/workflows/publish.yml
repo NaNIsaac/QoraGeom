@@ -9,7 +9,7 @@ on:
 
 jobs:
   gates:
-    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@284b0786020434df16b096a3e11c56c6331dd81f
+    uses: NaNIsaac/.github/.github/workflows/publish-gates.yml@7650b4b6aa3b7592ab60162406f0ef534bd7cd59
     permissions:
       contents: read
     with:
@@ -26,7 +26,7 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.0
       - name: Check tag matches pyproject version
         run: |
           VERSION=$(uv version --short)
