@@ -25,10 +25,6 @@
           "link": "guides/geometry-and-io.md"
         },
         {
-          "text": "SPEC and frame readers",
-          "link": "guides/file-readers.md"
-        },
-        {
           "text": "BCDI pipeline",
           "link": "guides/pipelines.md"
         },
