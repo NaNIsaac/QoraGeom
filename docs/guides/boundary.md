@@ -1,9 +1,6 @@
 # Project boundary
 
-
-**Current implementation:** QoraGeom 0.1.0 contains diffraction geometry, coordinates and reciprocal-space utilities **and** legacy SPEC parsing and optional MAT/TIFF/HDF5 frame loaders. The guides describe the code available today.
-
-**Planned boundary:** the geometry/numerical core stays independent of experiment-file formats. SPEC and detector-frame readers move to [CXD](https://github.com/NaNIsaac/CXD) in a later release; their current usage is collected in the [file-reader guide](file-readers.md).
-
-This boundary is an architectural direction, **not** a claim that the file readers have already been removed.
-
+QoraGeom computes diffraction geometry, coordinates and reciprocal-space quantities from numbers. It
+reads no experiment files: the SPEC parser, the detector-frame loaders and the bridge from a SPEC
+scan to `ScanGeometry` are in [CXD](https://github.com/NaNIsaac/CXD) (`cxd.io`). Pass the circle
+readings, energy and distance those readers return to `rocking_scan_geometry`.

@@ -119,3 +119,18 @@ pixel_y_dir: [-0.5        0.8660254  0.       ]
 q_lab:       [-5.45985588e-01  2.03742181e+00 -2.24095052e-04]
 ```
 
+
+## Rocking scan to a lab-frame volume
+
+`rocking_scan_geometry` takes the circle readings of a rocking scan, the energy and the detector distance, builds the basis from the diffractometer's axis strings (`Diffractometer.rocking_basis`), and returns a `ScanGeometry` with the bases, the lab voxel size and the basis diagnostics. It covers every layout in the registry (`34idc`, `P10sixc`, `id01`) for rocking about any one sample circle or the energy. `examples/scan_to_lab.py` resamples a volume to the lab frame:
+
+<!-- test -->
+```bash
+uv run python examples/scan_to_lab.py
+```
+
+```
+phi 34idcTIM2 9.0 keV 0.5 m
+voxel 19.57 nm, cond 1.41
+(64, 64, 32)
+```
