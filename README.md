@@ -28,7 +28,7 @@ See the [changelog](https://github.com/NaNIsaac/QoraGeom/blob/main/CHANGELOG.md)
 
 ## Install
 
-Requires Python 3.13 or later. [QoraGeom 0.1.0 is on PyPI](https://pypi.org/project/qorageom/).
+Requires Python 3.13 or later. [QoraGeom 0.2.0 is on PyPI](https://pypi.org/project/qorageom/).
 Create a small uv project and install it:
 
 <!-- test -->

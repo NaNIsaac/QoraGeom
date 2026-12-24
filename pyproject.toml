@@ -1,6 +1,6 @@
 [project]
 name = "qorageom"
-version = "0.1.0"
+version = "0.2.0"
 description = "X-ray diffraction geometry: 2θ, q, d, detector pixel q, diffractometer rotations, BCDI reciprocal basis and strain"
 readme = "README.md"
 license = "MIT"

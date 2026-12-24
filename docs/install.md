@@ -1,6 +1,6 @@
 # Installation
 
-QoraGeom 0.1.0 is available from [PyPI](https://pypi.org/project/qorageom/).
+QoraGeom 0.2.0 is available from [PyPI](https://pypi.org/project/qorageom/).
 It requires Python 3.13 or later and installs NumPy and SciPy.
 Inside an existing uv project, use `uv add qorageom`.
 
