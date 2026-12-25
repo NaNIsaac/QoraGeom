@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-24
+
+Breaking release: the SPEC parser and the frame loaders are gone; the package is geometry only.
+
 ### Removed (breaking)
 
 - `qorageom.spec` (`Spec`, `SpecScan`, `ScanAxis`), `qorageom.io` (`load_mat`, `load_tif_stack`,

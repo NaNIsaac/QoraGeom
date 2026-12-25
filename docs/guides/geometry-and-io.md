@@ -1,6 +1,6 @@
 # Geometry examples
 
-These examples retain the current 0.1.0 API. They are Python snippets, not independent shell commands; run them in order in a Python session. For a tested first command, start with the [tutorial](../tutorial.md).
+These examples retain the current 0.2.0 API. They are Python snippets, not independent shell commands; run them in order in a Python session. For a tested first command, start with the [tutorial](../tutorial.md).
 
 ## Units and conventions
 
